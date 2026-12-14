@@ -22,7 +22,7 @@ export default {
       ], 
       RPg: [
         { name: 'Yanbin Xie', img: 'xie-yanbin.jpg', position: 'Ph.D. in Psychology (Post-candidacy)', description: 'Her interest lies in how people relate to themselves and the world around them. Now she is digging into the topic of "love", curious about why some people who really wanna be liked still shy away from genuine kindness when it actually comes their way. She is a people person and always drawn to odd things.'},
-        { name: 'Davin Yeung', img: 'yeung-davin.jpg', position: 'Ph.D. in Psychology (Pre-candidacy)', description: 'He is intrigued by how intra-personal dynamics shape inter-personal relation, particularly how self-negation mirrors perceived judgment in social settings. In his leisure time, he enjoys strolling through the city and listening to music.'},
+        { name: 'Davin Yeung', img: 'yeung-davin.jpg', position: 'Ph.D. in Psychology (Post-candidacy)', description: 'He is intrigued by how intra-personal dynamics shape inter-personal relation, particularly how self-negation mirrors perceived judgment in social settings. In his leisure time, he enjoys strolling through the city and listening to music.'},
         { name: 'Shuxuan Chi', img: 'chi-shuxuan.jpg', position: 'Ph.D. in Psychology (Pre-candidacy)', description: 'She is interested in how individuals make sense of significant life experiences and integrate them into their evolving sense of self, particularly through the dynamic interply between autobiographical narratives and relationships with others. Outside of research, She enjoys nature through travel and photography. She is also a huge dog lover who is still waiting for a pup of her own.'},
 
       ], 
