@@ -38,7 +38,8 @@ export default {
 						</div>
 						<div class="flex-60">
 							<splide :options="{ type: 'fade', rewind: true, speed: 2000, arrows: false, drag: false, autoplay: true, interval: 4000, pauseOnHover: false, pauseOnFocus: false, lazyLoad: 'sequential' }" aria-label="Services">
-								<splide-slide><img src="./img/home/lab-photo-2026-12.jpg" width="636" height="358" alt=""><span class="splide-description">Dec 2026</span></splide-slide>	
+								<splide-slide><img src="./img/home/lab-photo-2026-12-2.jpg" width="636" height="358" alt=""><span class="splide-description">Dec 2026</span></splide-slide>	
+								<splide-slide><img src="./img/home/lab-photo-2026-12-1.jpg" width="636" height="358" alt=""><span class="splide-description">Dec 2026</span></splide-slide>	
 								<splide-slide><img src="./img/home/lab-photo-2026-11.jpg" width="636" height="358" alt=""><span class="splide-description">Nov 2026</span></splide-slide>	
 								<splide-slide><img src="./img/home/lab-photo-2026-10-2.jpg" width="636" height="358" alt=""><span class="splide-description">Oct 2026</span></splide-slide>	
 								<splide-slide><img src="./img/home/lab-photo-2026-10-1.JPG" width="636" height="358" alt=""><span class="splide-description">Oct 2026</span></splide-slide>	
@@ -86,17 +87,19 @@ export default {
 						</div>
 						<div class="flex-60">
 								<splide :options="{ type: 'fade', rewind: true, speed: 2000, arrows: false, drag: false, autoplay: true, interval: 4000, pauseOnHover: false, pauseOnFocus: false, lazyLoad: 'sequential' }" aria-label="Services">
-								<splide-slide><img data-splide-lazy="./img/home/service-photo-2026-11-01.jpg" width="636" height="358" alt=""><span class="splide-description">Nov 2026 – BNU Visit</span></splide-slide>
-								<splide-slide><img data-splide-lazy="./img/home/service-photo-2026-11-02.jpg" width="636" height="358" alt=""><span class="splide-description">Nov 2026 – BNU Visit</span></splide-slide>
-								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-07-01.jpeg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – ESCAP Symposium (France)</span></splide-slide>
-								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-07-02.jpg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – ESCAP Symposium (France)</span></splide-slide>
-								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-07-03.jpeg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – ESCAP Symposium (France)</span></splide-slide>
-								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-07-04.jpeg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – ESCAP Symposium (France)</span></splide-slide>
-								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-07-05.jpeg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – ESCAP Symposium (France)</span></splide-slide>
-								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-06-02.jpg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – YO Workshop</span></splide-slide>
-								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-06-01.jpg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – YO Workshop</span></splide-slide>
-								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-03.jpeg" width="636" height="358" alt=""><span class="splide-description">Mar 2025 – ACA Forum</span></splide-slide>
-								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-01.jpg" width="636" height="358" alt=""><span class="splide-description">Jan 2025 – SWD Workshop</span></splide-slide>	
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2026-12-1.jpg" width="636" height="358" alt=""><span class="splide-description">Dec 2026 – BOKSS workshop</span></splide-slide>
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2026-12-2.jpg" width="636" height="358" alt=""><span class="splide-description">Dec 2026 – BOKSS workshop</span></splide-slide>
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2026-11-1.jpg" width="636" height="358" alt=""><span class="splide-description">Nov 2026 – BNU Visit</span></splide-slide>
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2026-11-2.jpg" width="636" height="358" alt=""><span class="splide-description">Nov 2026 – BNU Visit</span></splide-slide>
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-07-1.jpeg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – ESCAP Symposium (France)</span></splide-slide>
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-07-2.jpg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – ESCAP Symposium (France)</span></splide-slide>
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-07-3.jpeg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – ESCAP Symposium (France)</span></splide-slide>
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-07-4.jpeg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – ESCAP Symposium (France)</span></splide-slide>
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-07-5.jpeg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – ESCAP Symposium (France)</span></splide-slide>
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-06-2.jpg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – YO Workshop</span></splide-slide>
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-06-1.jpg" width="636" height="358" alt=""><span class="splide-description">Jun 2025 – YO Workshop</span></splide-slide>
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-3.jpeg" width="636" height="358" alt=""><span class="splide-description">Mar 2025 – ACA Forum</span></splide-slide>
+								<splide-slide><img data-splide-lazy="./img/home/service-photo-2025-1.jpg" width="636" height="358" alt=""><span class="splide-description">Jan 2025 – SWD Workshop</span></splide-slide>	
 								<splide-slide><img data-splide-lazy="./img/home/service-photo-2024-10-2.jpeg" width="636" height="358" alt=""><span class="splide-description">Oct 2024 – BOKSS Workshop</span></splide-slide>
 								<splide-slide><img data-splide-lazy="./img/home/service-photo-2024-10-1.jpeg" width="636" height="358" alt=""><span class="splide-description">Oct 2024 – BOKSS Workshop</span></splide-slide>
 								<splide-slide><img data-splide-lazy="./img/home/service-photo-2024-09-26-1.jpg" width="636" height="358" alt=""><span class="splide-description">Sep 2024 – CUHK Seminar</span></splide-slide>
